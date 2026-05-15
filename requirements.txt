@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+requests
+plotly
+scikit-learn
+sentence-transformers
+PyMuPDF
+python-docx
+groq
+torch
+transformers
