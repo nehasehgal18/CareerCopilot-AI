@@ -1,7 +1,8 @@
+import streamlit as st
 from groq import Groq
 
 client = Groq(
-    api_key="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"
+    api_key=st.secrets["GROQ_API_KEY"]
 )
 
 def ask_career_question(question):
