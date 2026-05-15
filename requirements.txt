@@ -10,3 +10,4 @@ python-docx
 groq
 torch
 transformers
+pdfplumber
